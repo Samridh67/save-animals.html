@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saving Endangered Species</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Times New Roman", serif;
+            overflow-x: hidden;
+        }
+
+        /* FULLSCREEN BACKGROUND */
+
+        .poster {
+            width: 100%;
+            min-height: 100vh;
+            background-image:
+                linear-gradient(rgba(0, 60, 0, 0.45), rgba(0, 60, 0, 0.45)),
+                url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
+
+        /* TITLE */
+
+        .title {
+            text-align: center;
+            color: white;
+            font-size: 34px;
+            font-weight: bold;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        /* IMAGE SECTION */
+
+        .image-row {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .image-row img {
+            width: 150px;
+            height: 100px;
+            border: 3px solid #c7ab76;
+            object-fit: cover;
+        }
+
+        /* TEXT */
+
+        .content {
+            color: white;
+            font-size: 20px;
+            line-height: 1.8;
+            text-shadow: 1px 1px 3px black;
+        }
+
+        .content p {
+            margin-bottom: 22px;
+        }
+
+        .italic {
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width: 600px) {
+
+            .title {
+                font-size: 28px;
+            }
+
+            .content {
+                font-size: 18px;
+            }
+
+            .image-row img {
+                width: 130px;
+                height: 90px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="poster">
+
+        <div class="title">
+            Saving Endangered Species
+        </div>
+
+        <div class="image-row">
+
+            <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?q=80&w=1200" 
+            alt="Tiger">
+
+            <img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?q=80&w=1200" 
+            alt="Bird">
+
+        </div>
+
+        <div class="content">
+
+            <p>
+                From majestic animals to tiny insects, every creature plays a vital role in the ecosystem. Thus, protecting these creatures helps preserve biodiversity, which is essential for ecosystem flexibility.
+            </p>
+
+            <p>
+                It is also crucial for maintaining the
+                <span class="italic">balance in nature.</span>
+            </p>
+
+            <p>
+                Conservation efforts, such as habitat preservation, anti-poaching measures, and breeding programs are vital for protecting endangered species.
+            </p>
+
+            <p>
+                By saving them, we will ensure that future generations benefit from a rich and diverse ecosystem.
+            </p>
+
+            <p>
+             # Saving Animals
+
+Animals are an important part of nature and help maintain the balance of the environment. Every animal, from tiny insects to large mammals, plays a special role in the ecosystem. However, many animals are becoming endangered because of pollution, deforestation, hunting, and climate change. If we do not protect them, many species may disappear forever.
+
+Forests are being cut down to build cities and factories, causing animals to lose their homes. Pollution in rivers and oceans also harms marine life. Many animals accidentally eat plastic waste, which can kill them. Illegal hunting and poaching are other major threats to wildlife. Animals such as tigers, elephants, and rhinos are hunted for their skin, tusks, and horns.
+
+People can help save animals in many ways. Planting trees, reducing pollution, recycling waste, and protecting forests are important steps. Governments should create strict laws against hunting and protect wildlife sanctuaries.
+
+Saving animals is necessary for a healthy planet. Every creature has value and deserves to live safely. By protecting wildlife today, we can ensure a better and greener future for generations to come.
+           </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
